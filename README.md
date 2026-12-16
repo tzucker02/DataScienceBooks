@@ -5,7 +5,7 @@
 Books to help your data science career and education
 
 ## Ethics
-[Ethics and Technology 5th edition](https://github.com/tzucker02/DataScienceBooks/raw/main/Ethics/Ethics-and-Technology_5th_ed%5B2015%5D%20-%20highlighted.pdf)
+[Ethics and Technology 5th edition](https://github.com/tzucker02/DataScienceBooks/raw/main/Ethics/Ethics-and-Technology_5th_ed[2015]%20-%20highlighted.pdf)
 ## Machine Learning
 - [Deep Learning](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/Deep%20Learning%20by%20Ian%20Goodfellow%2C%20Yoshua%20Bengio%2C%20Aaron%20Courville%20(z-lib.org).pdf)
 - [Hands on Machine Learning](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/Hands-OnMachine-Learning%20-%20original.pdf)
