@@ -10,6 +10,10 @@ Books to help your data science career and education
 - [Deep Learning](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/Deep%20Learning%20by%20Ian%20Goodfellow%2C%20Yoshua%20Bengio%2C%20Aaron%20Courville%20(z-lib.org).pdf)
 - [Hands on Machine Learning](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/Hands-OnMachine-Learning%20-%20original.pdf)
 - [Patterns, Predictions and Actions](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/patterns%20predictions%20and%20actions.pdf)
+- [Machine Learning with PyTorch and Scikit-Learn](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/Machine%20Learning%20with%20PyTorch%20and%20Scikit-Learn%20Develop%20machine%20learning%20and%20deep%20learning%20models%20with%20Python.pdf)
+- [Machine Learning with Python: Design and Develop Machine and Depp Learning](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/Machine%20Learning%20with%20Python_%20Design%20and%20Develop%20Machine%20Learning%20and%20Deep%20Learning.pdf)
+- [Machine Learning Foundations, Methodologies, and Applications](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/Machine%20Learning_%20Foundations%2C%20Methodologies%2C%20and%20Applications.pdf)
+- [The Hundred Page Machine Learning Book](https://github.com/tzucker02/DataScienceBooks/raw/main/Machine%20Learning/The%20Hundred-Page%20Machine%20Learning%20Book.pdf)
 ## Mathematics
 - [Introduction to Applied Linear Algebra](https://github.com/tzucker02/DataScienceBooks/raw/main/Mathematics/introduction%20to%20applied%20linear%20algebra.pdf)
 - [Essential Math for Data Science](https://github.com/tzucker02/DataScienceBooks/raw/main/Mathematics/Essential%20Math%20for%20Data%20Science.pdf)
@@ -28,5 +32,5 @@ Books to help your data science career and education
 - [Elementary Statistics](https://github.com/tzucker02/DataScienceBooks/raw/main/Statistics/elementary%20statistics%20-%20highlighted.pdf)
 ## Other Files
 - [Principles of Risk Minimization](https://github.com/tzucker02/DataScienceBooks/raw/main/NIPS-1991-principles-of-risk-minimization-for-learning-theory-Paper.pdf)
-- [Storytelling with Data](https://github.com/tzucker02/DataScienceBooks/raw/main/Storytelling%20with%20data%20a%20data%20visualization%20guide%20for%20business%20professionals.pdf)
-- [Data Science For Business](https://github.com/tzucker02/DataScienceBooks/raw/main/data%20science%20for%20business%20-%20sm.pdf)
+- [Storytelling with Data](https://github.com/tzucker02/DataScienceBooks/raw/main/Other%20visualization%20guides/Storytelling%20with%20data%20a%20data%20visualization%20guide%20for%20business%20professionals.pdf)
+- [Data Science For Business](https://github.com/tzucker02/DataScienceBooks/raw/main/General%20Data%20Science/data%20science%20for%20business%20-%20sm.pdf)
