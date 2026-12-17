@@ -22,7 +22,7 @@ Books to help your data science career and education
 - [Linear Algebra for Data Science - O'Reilly](https://github.com/tzucker02/DataScienceBooks/raw/main/Mathematics/LIBGEN%20-%20OREILLY%20-%20Linear%20Algebra%20for%20Data%20Science_%20From%20Core%20Concepts%20to%20Applications%20Using%20Python%20(2022).pdf)
 - [Introduction to Applied Linear Algebra](https://github.com/tzucker02/DataScienceBooks/raw/main/Mathematics/introduction%20to%20applied%20linear%20algebra.pdf)
 ## Python
-- [A Whirlwind Tour of Python](https://github.com/tzucker02/DataScienceBooks/raw/main/Python/A%20Whirlwind%20Tour%20of%20Python.pdf)
+- [A Whirlwind Tour of Python](https://github.com/tzucker02/DataScienceBooks/raw/main/Python/A%20Whirlwind%20Tour%20of%20Python/A%20Whirlwind%20Tour%20of%20Python.pdf)
 - [Python 3.13.1 tutorial](https://github.com/tzucker02/DataScienceBooks/raw/main/Python/Python%20tutorial/00%20-%20Full%20text%20-%20Python%20tutorial.pdf)
 - [Python Web Documentation](https://docs.python.org/3/)
 ## Statistics
