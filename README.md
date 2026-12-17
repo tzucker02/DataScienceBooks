@@ -31,6 +31,7 @@ Books to help your data science career and education
 - [Statitical foundations of Data](https://github.com/tzucker02/DataScienceBooks/raw/main/Statistics/Statistical%20Foudations%20of%20Data%20Science/Statistical%20Foundations%20Of%20Data%20Science%20(2020%2C%20Chapman%26Hall_CRC%20_Taylor%20%26%20Francis%20Group).pdf)
 - [Statistics in a Nutshell](https://github.com/tzucker02/DataScienceBooks/raw/main/Statistics/Statistics_in_a_Nutshell-EN-Sarah_Boslaugh_Paul_Watters.pdf)
 - [Elementary Statistics](https://github.com/tzucker02/DataScienceBooks/raw/main/Statistics/elementary%20statistics%20-%20highlighted.pdf)
+- [Introduction to Statistical Learning with Python](https://github.com/tzucker02/DataScienceBooks/raw/main/Statistics/Introduction%20to%20Statistical%20Learning%20with%20Python/Intro_Statistical_Learning_with_Python%20-%20original.pdf)
 ## Other Files
 - [Principles of Risk Minimization](https://github.com/tzucker02/DataScienceBooks/raw/main/NIPS-1991-principles-of-risk-minimization-for-learning-theory-Paper.pdf)
 - [Storytelling with Data](https://github.com/tzucker02/DataScienceBooks/raw/main/Other%20visualization%20guides/Storytelling%20with%20data%20a%20data%20visualization%20guide%20for%20business%20professionals.pdf)
